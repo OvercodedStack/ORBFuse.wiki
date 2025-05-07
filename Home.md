@@ -1,1 +1,1 @@
-Welcome to the SLAMFuse wiki!
+This page serves as a introduction to the more complex aspects of SLAMFuse. I will be adding more information to here slowly over time as I get enough time to update the codebase and the wiki. 
