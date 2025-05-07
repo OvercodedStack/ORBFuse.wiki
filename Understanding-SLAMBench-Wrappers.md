@@ -33,6 +33,8 @@ SLAMBench currently supports the following algorithms:
 SLAMBench SLAM algorithms are essentially the original SLAM algorithms which are modified with a wrapper in order for SLAMBench to control the rate of information that is sent to the SLAM Algorithm. This is further enhanced by SLAMBench by controlling the initialization and destruction of the algorithm. SLAMFuse creates .SLAM files which are essentially binary files that compile a dataset into a universal format that SLAMFuse/SLAMBench uses to test SLAM Algorithms on. Because of this, SLAMFuse actually sends as closely binary image file into the SLAM algorithm. 
 
 
+Everything below this line is taken from the SLAMBench 3.0 repository.
+
 ## How to add a new benchmark in SLAMBench ? ##
 
 The main reason to provide a new version of SLAMBench is not only because of the introduction of new benchmarks but also because we provide now 
